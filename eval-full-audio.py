@@ -9,6 +9,7 @@ Usage:
   python eval-full-audio.py <audio.wav> [--model path-or-id] [--threshold 0.6]
 """
 
+import utils.session
 import argparse
 import sys
 
